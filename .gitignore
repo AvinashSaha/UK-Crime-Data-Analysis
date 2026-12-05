@@ -1,0 +1,10 @@
+# Data files are too large for GitHub
+*.gz
+*.csv
+*.parquet
+spark-warehouse/
+metastore_db/
+derby.log
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
